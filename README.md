@@ -1,16 +1,16 @@
-## Hi there 👋
+# Gibreel
 
-<!--
-**Gibreel-uArch/Gibreel-uArch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Student (2nd Year) focused on Computer Architecture and Digital Systems Design.
 
-Here are some ideas to get you started:
+### Technical Interests
+* **Computer & Microarchitecture** (Focusing on RISC-V ISA)
+* **Digital Design & Simulation** (HDL, RTL design)
+* **Exploring Emerging Hardware Technologies**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Do Here
+* Hosting open-source projects and academic utilities to assist fellow computer engineering students.
+* Building and sharing my foundational hardware/software experiments.
+
+---
+*"Simplicity is the ultimate sophistication."*
+

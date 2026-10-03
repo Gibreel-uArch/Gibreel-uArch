@@ -1,6 +1,6 @@
 # Gibreel
 
-Computer Engineering Student (2nd Year) focused on Computer Architecture and Digital Systems Design.
+Computer Engineering Student focused on Computer Architecture and Digital Systems Design.
 
 ### Technical Interests
 * **Computer & Microarchitecture** (Focusing on RISC-V ISA)
